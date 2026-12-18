@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Selectors</title>
+  <style>
+p { color: #333366; }
+    #notice { background: lightyellow; border: 2px solid orange; padding: 10px; }
+    .core { color: green; font-weight: bold; }
+    .extra { color: gray; font-style: italic; }
+    a[href*="http"] { color: red; }
+    a:hover { background: yellow; }
+    p::first-letter { font-size: 30px; color: purple; }
+    .numbers li:nth-child(even) { background: lightblue; }
+    h2::before { content: "★ "; color: orange; }
+  </style>
+</head>
+<body>
+<h1>CSS Selectors</h1>
+  <h2>Subjects</h2>
+  <p>Paragraph one is colored by the element selector.</p>
+  <p>Paragraph two is also colored.</p>
+  <div id="notice">This div has a unique id.</div>
+  <ul>
+    <li class="core">HTML</li>
+    <li class="core">CSS</li>
+    <li class="extra">JavaScript</li>
+    <li class="extra">Python</li>
+  </ul>
+  <ol class="numbers">
+    <li>One</li>
+    <li>Two</li>
+    <li>Three</li>
+    <li>Four</li>
+  </ol>
+  <p><a href="https://www.w3schools.com">External link</a> | <a href="#notice">Local link</a></p>
+</body>
+</html>

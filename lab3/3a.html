@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Position</title>
+  <style>
+.box { width: 150px; height: 50px; margin: 10px; padding: 8px; color: white; }
+    .static { background: steelblue; position: static; top: 20px; left: 20px; }
+    .relative { background: tomato; position: relative; top: 20px; left: 40px; }
+  </style>
+</head>
+<body>
+<h3>position: static (top and left are ignored)</h3>
+  <div class="box static">Static</div>
+  <h3>position: relative (moved 20px down, 40px right)</h3>
+  <div class="box relative">Relative</div>
+  <div class="box static">Normal box below</div>
+</body>
+</html>

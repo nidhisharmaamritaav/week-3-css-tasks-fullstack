@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Box Model</title>
+  <style>
+.box { width: 120px; padding: 10px; margin: 8px; border: 3px solid; }
+    .red { border-color: red; }
+    .green { border-color: green; }
+    .blue { border-color: blue; }
+    .row .box { display: inline-block; }
+    .d { width: 120px; height: 40px; background: lightgreen; border: 2px solid green; margin: 4px; }
+    .b { display: block; }
+    .i { display: inline; }
+    .ib { display: inline-block; }
+    .round { border-radius: 20px; }
+    .circle { border-radius: 50%; text-align: center; }
+    .size { width: 200px; padding: 20px; border: 5px solid black; margin: 5px; background: #eee; }
+    .cb { box-sizing: content-box; }
+    .bb { box-sizing: border-box; }
+  </style>
+</head>
+<body>
+<h3>1. Default (stacked)</h3>
+  <div class="box red">Box 1</div>
+  <div class="box green">Box 2</div>
+  <div class="box blue">Box 3</div>
+  <h3>2. Side by side with inline-block</h3>
+  <div class="row">
+    <div class="box red">Box 1</div>
+    <div class="box green">Box 2</div>
+    <div class="box blue">Box 3</div>
+  </div>
+  <h3>3. block, inline and inline-block</h3>
+  <span class="d b">block</span>
+  <span class="d i">inline</span>
+  <span class="d ib">inline-block</span>
+  <h3>4. border-radius</h3>
+  <div class="box red round">Rounded</div>
+  <div class="box green circle">Circle</div>
+  <h3>5. box-sizing</h3>
+  <div class="size cb">content-box (total 250px)</div>
+  <div class="size bb">border-box (total 200px)</div>
+</body>
+</html>
